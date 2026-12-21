@@ -4,7 +4,9 @@
 
 **Result in one sentence:** DistilBERT got 82.5% test accuracy vs. 81.1% for TF-IDF + logistic regression, and it did better on the small products (like student loans and bank accounts), but it took about 7 minutes to train instead of 10 seconds, so it only partly earned its keep.
 
-**Video:** [PASTE VIDEO LINK HERE]
+**Video:** 
+
+https://drive.google.com/file/d/1rUp7TUTJJEoR2VDZPsm4uJy1bxLml23I/view?usp=drivesdk
 
 ## What this project does
 
@@ -71,8 +73,8 @@ Everything is written to `outputs/` (figures are in `outputs/figures/`).
 
 ## Hardware and time
 
-- Data prep: about [FILL IN] minutes on the Kaggle CPU. Baseline: about 10 seconds to train.
-- DistilBERT (4 epochs max, 20,000 complaints, 256 tokens): about 7 minutes (411 seconds for run1) on a Kaggle Tesla T4.
+- Data prep: about a few minutes on the Kaggle CPU. Baseline: about 10 seconds to train.
+- DistilBERT (4 epochs max, 20,000 complaints, 256 tokens): about 7 minutes (417 seconds for run1) on a Kaggle Tesla T4.
 - Trained weights are not included (about 250 MB); rerunning step 3 recreates them.
 
 ## Notes
