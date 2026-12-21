@@ -1,0 +1,8 @@
+# big or private files: the README explains how to remake them
+data/
+outputs/*.pt
+outputs/train.csv
+outputs/val.csv
+outputs/test.csv
+outputs/network_error_examples.csv
+__pycache__/
