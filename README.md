@@ -8,6 +8,10 @@
 
 https://drive.google.com/file/d/1rUp7TUTJJEoR2VDZPsm4uJy1bxLml23I/view?usp=drivesdk
 
+**Kaggle Notebook:**
+
+https://www.kaggle.com/code/emilykoprowski/cfpb-complaints
+
 ## What this project does
 
 It reads a consumer's complaint to the CFPB and predicts which financial
