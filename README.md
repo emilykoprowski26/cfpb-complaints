@@ -59,7 +59,7 @@ run with the better *validation* score. To check that step 3 runs without
 waiting for a full training, set `RUN_TAG = "smoke"` and `SUBSET = 200` first
 (don't evaluate that run), then change them back.
 
-Everything is written to `outputs/` (figures are in `outputs/figures/`).
+Running the scripts writes everything to `outputs/`. The results from my run are included here in the main folder.
 
 ## What each file does
 
