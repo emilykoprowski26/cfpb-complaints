@@ -1,0 +1,6 @@
+{
+  "model": "TF-IDF + logistic regression",
+  "best_C": 1,
+  "val_accuracy": 0.822,
+  "train_seconds": 8.921894073486328
+}

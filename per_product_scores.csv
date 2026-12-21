@@ -1,0 +1,9 @@
+product,baseline precision,baseline recall,network precision,network recall
+Bank account,0.732,0.695,0.718,0.8
+"Consumer, vehicle or payday loan",0.748,0.528,0.752,0.577
+Credit or prepaid card,0.741,0.75,0.782,0.723
+Credit reporting,0.824,0.871,0.878,0.836
+Debt collection,0.792,0.829,0.799,0.857
+Money transfer or virtual currency,0.774,0.436,0.789,0.545
+Mortgage,0.887,0.921,0.889,0.94
+Student loan,0.919,0.787,0.791,0.914

@@ -1,0 +1,41 @@
+TEST-SET COMPARISON
+                                 model  test accuracy  macro precision  macro recall  validation accuracy  training time (s)
+Baseline: TF-IDF + logistic regression         0.8110           0.8022        0.7274               0.8220                  9
+        Network: DistilBERT fine-tuned         0.8253           0.8000        0.7739               0.8353                417
+
+Network parameters: 66,959,624 | device: cuda | best epoch: 2 of 4
+
+PER-PRODUCT SCORES (test)
+                           product  baseline precision  baseline recall  network precision  network recall
+                      Bank account               0.732            0.695              0.718           0.800
+  Consumer, vehicle or payday loan               0.748            0.528              0.752           0.577
+            Credit or prepaid card               0.741            0.750              0.782           0.723
+                  Credit reporting               0.824            0.871              0.878           0.836
+                   Debt collection               0.792            0.829              0.799           0.857
+Money transfer or virtual currency               0.774            0.436              0.789           0.545
+                          Mortgage               0.887            0.921              0.889           0.940
+                      Student loan               0.919            0.787              0.791           0.914
+
+WHO FIXES WHOSE MISTAKES (test)
+Both right:                    2260
+Network right, baseline wrong: 216
+Baseline right, network wrong: 173
+Both wrong:                    351
+
+Baseline: most common mistakes (true -> predicted)
+  Debt collection -> Credit reporting: 74
+  Credit reporting -> Debt collection: 68
+  Credit or prepaid card -> Credit reporting: 40
+  Bank account -> Credit or prepaid card: 35
+  Consumer, vehicle or payday loan -> Credit reporting: 30
+  Consumer, vehicle or payday loan -> Debt collection: 24
+
+Network: most common mistakes (true -> predicted)
+  Credit reporting -> Debt collection: 85
+  Debt collection -> Credit reporting: 39
+  Credit or prepaid card -> Bank account: 30
+  Credit reporting -> Credit or prepaid card: 27
+  Credit or prepaid card -> Credit reporting: 26
+  Credit or prepaid card -> Debt collection: 25
+
+Saved 15 network mistakes to outputs/network_error_examples.csv

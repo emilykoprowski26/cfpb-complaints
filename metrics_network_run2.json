@@ -1,0 +1,14 @@
+{
+  "model": "distilbert-base-uncased",
+  "tag": "run2",
+  "lr": 1e-05,
+  "epochs_run": 4,
+  "best_epoch": 4,
+  "max_len": 256,
+  "batch_size": 32,
+  "weight_decay": 0.01,
+  "val_accuracy": 0.8386666666666667,
+  "train_seconds": 420.34217071533203,
+  "parameters": 66959624,
+  "device": "cuda"
+}
